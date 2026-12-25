@@ -1,0 +1,339 @@
+<!DOCTYPE html>
+<html lang="ru">
+
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#090A0C">
+  <title>Новый год в КиберОмске - ARENA CYBEROMSK, компьютерный клуб в Омске</title>
+  <meta name="description" content="Учебный новогодний лендинг по клубу ARENA CYBEROMSK (Омск, проспект Карла Маркса, 18, 3 этаж). Забронируйте место на каникулы.">
+
+  <!-- Шрифт -->
+  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Manrope:wght@400;600;700;800&display=swap">
+
+  <!-- Стили (порядок важен: от общих к частным) -->
+  <link rel="stylesheet" href="css/variables.css">
+  <link rel="stylesheet" href="css/base.css">
+  <link rel="stylesheet" href="css/effects.css">
+  <link rel="stylesheet" href="css/layout.css">
+  <link rel="stylesheet" href="css/components.css">
+  <link rel="stylesheet" href="css/responsive.css">
+</head>
+
+<body>
+
+  <!-- Новогодний декор: гирлянда из флажков -->
+  <svg class="bunting" viewBox="0 0 1400 100" aria-hidden="true">
+    <path class="string" d="M0 12 Q350 76 700 12 Q1050 76 1400 12"/>
+    <g class="flag" style="--d:0.0s">
+      <polygon points="30,18 110,18 70,86" fill="#ff5a5f"/>
+      <text x="70" y="54">С</text>
+    </g>
+    <g class="flag" style="--d:0.6s">
+      <polygon points="220,27 300,27 260,95" fill="#ffd23f"/>
+      <text x="260" y="63">Н</text>
+    </g>
+    <g class="flag" style="--d:0.9s">
+      <polygon points="315,28 395,28 355,96" fill="#35d6a0"/>
+      <text x="355" y="64">О</text>
+    </g>
+    <g class="flag" style="--d:1.2s">
+      <polygon points="410,27 490,27 450,95" fill="#4cc9f0"/>
+      <text x="450" y="63">В</text>
+    </g>
+    <g class="flag" style="--d:0.0s">
+      <polygon points="505,23 585,23 545,91" fill="#ff5a5f"/>
+      <text x="545" y="59">Ы</text>
+    </g>
+    <g class="flag" style="--d:0.3s">
+      <polygon points="600,17 680,17 640,85" fill="#ffd23f"/>
+      <text x="640" y="53">М</text>
+    </g>
+    <g class="flag" style="--d:0.9s">
+      <polygon points="790,22 870,22 830,90" fill="#35d6a0"/>
+      <text x="830" y="58">Г</text>
+    </g>
+    <g class="flag" style="--d:1.2s">
+      <polygon points="885,26 965,26 925,94" fill="#4cc9f0"/>
+      <text x="925" y="62">О</text>
+    </g>
+    <g class="flag" style="--d:0.0s">
+      <polygon points="980,28 1060,28 1020,96" fill="#ff5a5f"/>
+      <text x="1020" y="64">Д</text>
+    </g>
+    <g class="flag" style="--d:0.3s">
+      <polygon points="1075,27 1155,27 1115,95" fill="#ffd23f"/>
+      <text x="1115" y="63">О</text>
+    </g>
+    <g class="flag" style="--d:0.6s">
+      <polygon points="1170,25 1250,25 1210,93" fill="#35d6a0"/>
+      <text x="1210" y="61">М</text>
+    </g>
+    <g class="flag" style="--d:0.9s">
+      <polygon points="1265,20 1345,20 1305,88" fill="#4cc9f0"/>
+      <text x="1305" y="56">!</text>
+    </g>
+  </svg>
+
+  <!-- Шапка -->
+  <header>
+    <div class="wrap">
+      <a class="logo" href="#top">ARENA <span>CYBEROMSK</span></a>
+      <nav>
+        <a href="#how">Как попасть</a>
+        <a href="#why">О клубе</a>
+        <a href="#prices">Тарифы</a>
+        <a href="#faq">Вопросы</a>
+        <a class="ext" href="https://cyberomsk.ru/" target="_blank" rel="noopener">Основной сайт</a>
+        <a class="btn sm" href="#join">Забронировать</a>
+      </nav>
+    </div>
+  </header>
+
+  <main id="top">
+
+    <!-- Первый экран -->
+    <div class="wrap hero">
+      <div>
+        <p class="eyebrow">ARENA · компьютерный клуб в Омске</p>
+        <h1>Новый год в <em>КиберОмске</em></h1>
+        <p class="lead">
+          Новогодние каникулы в центре Омска для компании друзей, команды и тех, кто играет в одиночку:
+          игровые ПК, командные комнаты, PlayStation и приложение клуба. Оставьте заявку на бронь места.
+        </p>
+        <a class="btn" href="#join">Забронировать место</a>
+        <a class="ghost" href="#why">Посмотреть клуб</a>
+        <div class="stats">
+          <div><b>60+</b><span>игровых ПК</span></div>
+          <div><b>4</b><span>формата игры</span></div>
+          <div><b>24/7</b><span>всегда открыто</span></div>
+        </div>
+      </div>
+
+      <!-- Интерактивный элемент: ёлка с игрушками (логика в js/ornaments.js) -->
+      <div class="treebox">
+        <div class="tree" role="group" aria-label="Новогодняя ёлка: нажмите на игрушку, чтобы узнать факт о клубе">
+          <span class="star" aria-hidden="true"></span>
+          <span class="tier t1" aria-hidden="true"></span>
+          <span class="tier t2" aria-hidden="true"></span>
+          <span class="tier t3" aria-hidden="true"></span>
+          <span class="trunk" aria-hidden="true"></span>
+
+          <button type="button" class="orn" style="--x:50%; --y:32%; --c:#ff5a5f"
+                  data-fact="В клубе больше 60 игровых ПК: основной зал, командные комнаты и премиум-зона.">
+            <span class="ball">60+</span>
+          </button>
+          <button type="button" class="orn" style="--x:38%; --y:52%; --c:#ffd23f"
+                  data-fact="Клуб открыт круглосуточно, 24/7, каждый день без выходных.">
+            <span class="ball">24/7</span>
+          </button>
+          <button type="button" class="orn" style="--x:60%; --y:66%; --c:#4cc9f0"
+                  data-fact="Есть консольная зона: PS4 и PS5 на больших 4K-телевизорах.">
+            <span class="ball">PS5</span>
+          </button>
+          <button type="button" class="orn" style="--x:34%; --y:80%; --c:#35d6a0"
+                  data-fact="В приложении клуба можно выбрать место на карте, пополнить баланс и следить за сессией.">
+            <span class="ball">App</span>
+          </button>
+        </div>
+        <p class="fact" id="fact" aria-live="polite">Нажмите на игрушку, чтобы узнать факт о клубе.</p>
+      </div>
+    </div>
+
+    <!-- 01. Как попасть -->
+    <section id="how" class="band band-cream">
+      <div class="wrap">
+        <p class="eyebrow">01 Как попасть</p>
+        <h2>Как попасть <em>в клуб</em></h2>
+        <p class="sub">Три шага от заявки до игры.</p>
+        <ol class="list">
+          <li>
+            <b>1</b>
+            <h3>Бронь</h3>
+            <p>Оставьте заявку на форме внизу страницы.</p>
+          </li>
+          <li>
+            <b>2</b>
+            <h3>Приложение</h3>
+            <p>В приложении клуба выберите место на карте, пополните баланс и следите за сессией.</p>
+          </li>
+          <li>
+            <b>3</b>
+            <h3>Приходите</h3>
+            <p>Проспект Карла Маркса, 18, 3 этаж, Омск. Клуб открыт круглосуточно.</p>
+          </li>
+        </ol>
+        <p class="note">Свободные места и актуальные условия смотрите в приложении клуба и на cyberomsk.ru.</p>
+      </div>
+    </section>
+
+    <!-- 02. Пространство -->
+    <section id="why" class="band band-red">
+      <div class="wrap">
+        <p class="eyebrow">02 Пространство</p>
+        <h2>Почему <em>КиберОмск</em></h2>
+        <p class="sub">
+          Клуб открыт 24/7, в нём есть командные комнаты и премиум-зона с мониторами 280 Гц,
+          а место можно выбрать на карте в приложении. Выбирайте формат вечера.
+        </p>
+        <dl>
+          <div>
+            <dt>Основной зал</dt>
+            <dd>Видеокарты RTX 3060 Ti, процессоры Intel Core i5-9600KF и мониторы 144 Гц.</dd>
+          </div>
+          <div>
+            <dt>Командные комнаты</dt>
+            <dd>Три отдельные комнаты Bootcamp A, B и XL для игры и тренировок командой.</dd>
+          </div>
+          <div>
+            <dt>Премиум-зона</dt>
+            <dd>Пять мест с процессорами Intel Core i5-13600KF и мониторами 280 Гц.</dd>
+          </div>
+          <div>
+            <dt>Консольная зона</dt>
+            <dd>PS4 и PS5 на больших 4K-телевизорах, игра на диванах.</dd>
+          </div>
+        </dl>
+        <p class="note">Оценки гостей по данным сайта клуба: 5,0 на Яндекс Картах (492 отзыва) и 4,9 в 2ГИС (710 отзывов).</p>
+      </div>
+    </section>
+
+    <!-- 03. Тарифы -->
+    <section id="prices" class="band band-dark">
+      <div class="wrap">
+        <p class="eyebrow">03 Тарифы</p>
+        <h2>Выберите свой <em>формат игры</em></h2>
+        <p class="sub">Основной зал, будни. Цены взяты с сайта клуба на декабрь 2026 года.</p>
+        <div class="tar">
+          <div>
+            <h3>Днём</h3>
+            <small>07:30 — 22:00</small>
+            <p><span>1 час</span><b>80 ₽</b></p>
+            <p><span>Игровой (3 часа)</span><b>210 ₽</b></p>
+            <p><span>Арена+ (5 часов)</span><b>320 ₽</b></p>
+          </div>
+          <div>
+            <h3>Ночью</h3>
+            <small>22:00 — 07:30</small>
+            <p><span>1 час</span><b>90 ₽</b></p>
+            <p><span>Ночной</span><b>360 ₽</b></p>
+          </div>
+        </div>
+        <p class="note">Тарифы других зон и выходных дней уточняйте на cyberomsk.ru: они отличаются.</p>
+      </div>
+    </section>
+
+    <section id="faq" class="band band-green">
+      <div class="wrap">
+        <p class="eyebrow">Вопросы</p>
+        <h2>Частые <em>вопросы</em></h2>
+        <details>
+          <summary>Где находится клуб?</summary>
+          <p>Омск, проспект Карла Маркса, 18, 3 этаж. Клуб работает круглосуточно, каждый день.</p>
+        </details>
+        <details>
+          <summary>Сколько стоит игра?</summary>
+          <p>В основном зале в будни днём час стоит 80 ₽, ночью 90 ₽. Тарифы других зон смотрите на сайте клуба.</p>
+        </details>
+        <details>
+          <summary>Есть ли приложение клуба?</summary>
+          <p>Да, для iOS и Android. В нём можно выбрать место на карте клуба, пополнить баланс, управлять сессией и заказывать еду.</p>
+        </details>
+      </div>
+    </section>
+
+    <!-- 04. Бронь: единственное целевое действие страницы (логика в js/form.js) -->
+    <section id="join" class="band band-dark">
+      <div class="wrap">
+        <p class="eyebrow">04 Бронь</p>
+        <h2>Забронируйте место <em>на каникулы</em></h2>
+        <div class="formwrap">
+          <form id="f" novalidate>
+
+            <label>Имя
+              <input type="text" id="name" name="name" autocomplete="given-name"
+                     placeholder="Например, Иван" aria-describedby="e-name">
+              <span class="err" id="e-name"></span>
+            </label>
+
+            <label>Эл. почта
+              <input type="email" id="mail" name="mail" autocomplete="email"
+                     placeholder="name@mail.ru" aria-describedby="e-mail">
+              <span class="err" id="e-mail"></span>
+            </label>
+
+            <!-- Пароль: скрыт точками, кнопка «глаз» показывает и скрывает (js/password-toggle.js) -->
+            <div class="field">
+              <label for="pass">Пароль для личного кабинета</label>
+              <span class="hint" id="h-pass">От 8 до 32 символов, минимум одна буква и одна цифра, без пробелов.</span>
+              <div class="pw">
+                <input type="password" id="pass" name="pass" autocomplete="new-password"
+                       aria-describedby="h-pass e-pass">
+                <button type="button" class="eye" id="eye" aria-label="Показать пароль" aria-pressed="false">
+                  <svg class="on" viewBox="0 0 24 24" aria-hidden="true">
+                    <path d="M1 12s4-7 11-7 11 7 11 7-4 7-11 7S1 12 1 12z"/>
+                    <circle cx="12" cy="12" r="3"/>
+                  </svg>
+                  <svg class="off" viewBox="0 0 24 24" aria-hidden="true">
+                    <path d="M17.9 17.9A10.9 10.9 0 0112 19C5 19 1 12 1 12a18 18 0 015.1-5.9M9.9 5.2A10.4 10.4 0 0112 5c7 0 11 7 11 7a18 18 0 01-2.2 3.2M1 1l22 22"/>
+                  </svg>
+                </button>
+              </div>
+              <span class="err" id="e-pass"></span>
+            </div>
+
+            <label>Во что будете играть
+              <select id="game" name="game" aria-describedby="e-game">
+                <option value="">Выберите вариант</option>
+                <option>CS2</option>
+                <option>Dota 2</option>
+                <option>Другая игра</option>
+                <option>Пока не знаю</option>
+              </select>
+              <span class="err" id="e-game"></span>
+            </label>
+
+            <div>
+              <label class="chk">
+                <input type="checkbox" id="agree" name="agree" aria-describedby="e-agree">
+                <span>Даю согласие на обработку персональных данных</span>
+              </label>
+              <span class="err" id="e-agree"></span>
+            </div>
+
+            <button class="btn" type="submit">Отправить заявку</button>
+          </form>
+
+          <!-- Подтверждение после успешной отправки -->
+          <div id="ok" role="status"></div>
+        </div>
+      </div>
+    </section>
+
+  </main>
+
+  <!-- Подвал -->
+  <footer>
+    <div class="wrap">
+      <div class="fgrid">
+        <div><b>Адрес</b>Омск, проспект Карла Маркса, 18, 3 этаж</div>
+        <div><b>Режим работы</b>Круглосуточно, каждый день</div>
+        <div><b>Связь</b>+7 3812 66-76-26, info@cyberomsk.ru</div>
+      </div>
+      <div class="fine">
+        Основной сайт клуба:
+        <a class="ext" href="https://cyberomsk.ru/" target="_blank" rel="noopener">cyberomsk.ru</a>.
+        Учебный лендинг по его материалам, не является сайтом клуба.
+        Форма учебная: данные никуда не отправляются.
+      </div>
+    </div>
+  </footer>
+
+  <!-- Скрипты (порядок важен: validators.js нужен для form.js) -->
+  <script src="js/ornaments.js" defer></script>
+  <script src="js/validators.js" defer></script>
+  <script src="js/password-toggle.js" defer></script>
+  <script src="js/form.js" defer></script>
+</body>
+
+</html>

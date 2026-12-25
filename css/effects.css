@@ -1,0 +1,80 @@
+/* Новогодние эффекты: снег и гирлянда из флажков */
+
+/* Снег падает над первым экраном двумя слоями разного размера */
+body::before,
+body::after {
+  content: "";
+  position: absolute;
+  top: 0;
+  left: 0;
+  right: 0;
+  height: 1100px;
+  pointer-events: none;
+  z-index: 0;
+}
+
+body::before {
+  background-image:
+    radial-gradient(3px 3px at 20px 30px, #fff, #0000),
+    radial-gradient(2px 2px at 90px 120px, #ffffffcc, #0000),
+    radial-gradient(4px 4px at 160px 60px, #fff, #0000),
+    radial-gradient(2px 2px at 50px 170px, #ffffffbb, #0000);
+  background-size: 200px 200px;
+  animation: snow 16s linear infinite;
+}
+
+body::after {
+  background-image:
+    radial-gradient(5px 5px at 60px 50px, #ffffffdd, #0000),
+    radial-gradient(3px 3px at 200px 190px, #fff, #0000),
+    radial-gradient(4px 4px at 270px 100px, #ffffffcc, #0000);
+  background-size: 320px 320px;
+  animation: snow2 24s linear infinite;
+}
+
+@keyframes snow {
+  to { background-position: 200px 200px; }
+}
+
+@keyframes snow2 {
+  to { background-position: -320px 320px; }
+}
+
+/* Гирлянда из флажков с буквами «С НОВЫМ ГОДОМ!» */
+.bunting {
+  position: relative;
+  z-index: 6;
+  display: block;
+  width: 100%;
+  height: auto;
+}
+
+.bunting .string {
+  fill: none;
+  stroke: #6b7385;
+  stroke-width: 3;
+}
+
+.bunting .flag {
+  transform-box: fill-box;
+  transform-origin: 50% 0;
+  animation: sway 3.2s ease-in-out infinite;
+  animation-delay: var(--d, 0s);
+}
+
+.bunting polygon {
+  stroke: var(--bg);
+  stroke-width: 3;
+  stroke-linejoin: round;
+}
+
+.bunting text {
+  fill: var(--ink);
+  font: 900 34px var(--font-head);
+  text-anchor: middle;
+}
+
+@keyframes sway {
+  0%, 100% { transform: rotate(-3deg); }
+  50%      { transform: rotate(3deg); }
+}

@@ -1,0 +1,22 @@
+/* Дизайн-токены: цвета, шрифты, общие значения */
+
+:root {
+  color-scheme: dark;
+
+  /* Цвета */
+  --bg: #090a0c;        /* тёмный фон, как на основном сайте клуба */
+  --ink: #0b0e14;       /* тёмный цвет текста на светлых блоках */
+  --cream: #fff4dc;     /* бумажный цвет: блоки, чек, билет */
+  --text: #f4efe2;      /* основной текст на тёмном фоне */
+  --muted: #c9ccd6;     /* второстепенный текст на тёмном фоне */
+  --yellow: #ffd23f;
+  --red: #ff5a5f;
+  --green: #35d6a0;
+  --blue: #4cc9f0;
+  --pine: #1f9d58;      /* хвоя ёлки */
+
+  /* Шрифты */
+  --font-head: "Rubik", "Arial Black", Arial, sans-serif;
+  --font-body: "Rubik", Arial, sans-serif;
+  --font-mono: "Roboto Mono", "Courier New", monospace;
+}

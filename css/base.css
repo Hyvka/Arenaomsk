@@ -1,0 +1,99 @@
+/* Базовые стили: сброс, типографика, контейнер, заголовки разделов */
+
+* {
+  box-sizing: border-box;
+}
+
+html {
+  scroll-behavior: smooth;
+}
+
+body {
+  margin: 0;
+  position: relative;
+  background-color: var(--bg);
+  color: var(--text);
+  font: 400 1.05rem/1.6 var(--font-body);
+}
+
+h1,
+h2,
+h3 {
+  font-family: var(--font-head);
+  font-weight: 900;
+  line-height: 1.05;
+  margin: 0;
+}
+
+a {
+  color: inherit;
+}
+
+.wrap {
+  max-width: 1040px;
+  margin: 0 auto;
+  padding: 0 24px;
+}
+
+:focus-visible {
+  outline: 3px solid var(--blue);
+  outline-offset: 3px;
+}
+
+/* Подпись раздела в виде бумажной бирки: «01 / Как попасть» */
+.eyebrow {
+  display: inline-block;
+  margin: 0 0 16px;
+  padding: 4px 12px;
+  background: var(--cream);
+  color: var(--ink);
+  font: 500 .85rem var(--font-mono);
+  transform: rotate(-1.5deg);
+}
+
+/* Цветные полосы-разделы */
+.band {
+  position: relative;
+  z-index: 1;
+  padding: 84px 0;
+}
+
+.band-cream { background-color: var(--cream); color: var(--ink); }
+.band-red   { background-color: var(--red);   color: var(--ink); }
+.band-green { background-color: var(--green); color: var(--ink); }
+.band-dark  { background-color: var(--bg);    color: var(--text); }
+
+.band-cream .eyebrow,
+.band-red .eyebrow,
+.band-green .eyebrow {
+  background: var(--ink);
+  color: var(--cream);
+}
+
+.band h2 {
+  font-size: clamp(2rem, 5vw, 3.4rem);
+  margin-bottom: 14px;
+}
+
+/* Выделенное слово в заголовке: волнистое подчёркивание */
+.band em {
+  font-style: normal;
+  text-decoration: underline wavy var(--yellow) 4px;
+  text-underline-offset: 8px;
+}
+
+.band-cream em,
+.band-red em,
+.band-green em {
+  text-decoration-color: var(--ink);
+}
+
+.sub {
+  max-width: 36em;
+  margin: 0 0 36px;
+}
+
+.note {
+  margin-top: 24px;
+  font-size: .92rem;
+}

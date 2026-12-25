@@ -1,0 +1,76 @@
+/* Адаптивность и уменьшенная анимация */
+
+@media (max-width: 800px) {
+  .hero {
+    grid-template-columns: 1fr;
+    gap: 36px;
+    padding-top: 28px;
+  }
+
+  .band {
+    padding: 56px 0;
+  }
+
+  nav {
+    gap: 14px;
+  }
+
+  nav a:not(.btn) {
+    font-size: .9rem;
+  }
+
+  .ghost {
+    margin: 12px 0 0;
+  }
+
+  .stats {
+    gap: 16px;
+  }
+
+  /* Шаги идут столбиком, пунктир не нужен */
+  .list {
+    grid-template-columns: 1fr;
+    gap: 28px;
+  }
+
+  .list::before {
+    display: none;
+  }
+
+  dl div {
+    grid-template-columns: 1fr;
+    gap: 6px;
+  }
+
+  .tar,
+  .fgrid {
+    grid-template-columns: 1fr;
+  }
+
+  form {
+    padding: 22px 20px 26px;
+  }
+
+  body::before,
+  body::after {
+    height: 1500px;
+  }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  html {
+    scroll-behavior: auto;
+  }
+
+  body::before,
+  body::after,
+  .bunting .flag {
+    animation: none;
+  }
+
+  .orn:hover,
+  .orn:focus-visible,
+  .orn.on {
+    animation: none;
+  }
+}
