@@ -1,8 +1,4 @@
-/**
- * Правила проверки полей формы.
- * Каждая функция получает значение поля и возвращает текст ошибки
- * или пустую строку, если значение корректно.
- */
+
 window.ArenaValidators = (function () {
   'use strict';
 
@@ -15,7 +11,6 @@ window.ArenaValidators = (function () {
   var PASS_MIN = 8;
   var PASS_MAX = 32;
 
-  /** Имя: 2-30 символов, буквы, пробел и дефис. */
   function name(value) {
     var text = value.trim();
     if (!text) {
@@ -27,7 +22,7 @@ window.ArenaValidators = (function () {
     return '';
   }
 
-  /** Почта: вид имя@домен.зона. */
+
   function mail(value) {
     if (!value) {
       return 'Введите почту.';
@@ -38,7 +33,7 @@ window.ArenaValidators = (function () {
     return '';
   }
 
-  /** Пароль: 8-32 символа, есть буква и цифра, нет пробелов. */
+
   function pass(value) {
     if (!value) {
       return 'Введите пароль.';
@@ -54,12 +49,10 @@ window.ArenaValidators = (function () {
     return '';
   }
 
-  /** Игра: должен быть выбран один из вариантов списка. */
   function game(value) {
     return value ? '' : 'Выберите вариант.';
   }
 
-  /** Согласие: галочка обязательна. */
   function agree(checked) {
     return checked ? '' : 'Нужно согласие на обработку данных.';
   }
