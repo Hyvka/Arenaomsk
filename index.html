@@ -8,10 +8,8 @@
   <title>Новый год в КиберОмске - ARENA CYBEROMSK, компьютерный клуб в Омске</title>
   <meta name="description" content="Учебный новогодний лендинг по клубу ARENA CYBEROMSK (Омск, проспект Карла Маркса, 18, 3 этаж). Забронируйте место на каникулы.">
 
-  <!-- Шрифт -->
   <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Manrope:wght@400;600;700;800&display=swap">
 
-  <!-- Стили (порядок важен: от общих к частным) -->
   <link rel="stylesheet" href="css/variables.css">
   <link rel="stylesheet" href="css/base.css">
   <link rel="stylesheet" href="css/effects.css">
@@ -22,7 +20,6 @@
 
 <body>
 
-  <!-- Новогодний декор: гирлянда из флажков -->
   <svg class="bunting" viewBox="0 0 1400 100" aria-hidden="true">
     <path class="string" d="M0 12 Q350 76 700 12 Q1050 76 1400 12"/>
     <g class="flag" style="--d:0.0s">
@@ -110,7 +107,7 @@
         </div>
       </div>
 
-      <!-- Интерактивный элемент: ёлка с игрушками (логика в js/ornaments.js) -->
+
       <div class="treebox">
         <div class="tree" role="group" aria-label="Новогодняя ёлка: нажмите на игрушку, чтобы узнать факт о клубе">
           <span class="star" aria-hidden="true"></span>
@@ -242,7 +239,6 @@
       </div>
     </section>
 
-    <!-- 04. Бронь: единственное целевое действие страницы (логика в js/form.js) -->
     <section id="join" class="band band-dark">
       <div class="wrap">
         <p class="eyebrow">04 Бронь</p>
@@ -304,7 +300,6 @@
             <button class="btn" type="submit">Отправить заявку</button>
           </form>
 
-          <!-- Подтверждение после успешной отправки -->
           <div id="ok" role="status"></div>
         </div>
       </div>
@@ -329,7 +324,6 @@
     </div>
   </footer>
 
-  <!-- Скрипты (порядок важен: validators.js нужен для form.js) -->
   <script src="js/ornaments.js" defer></script>
   <script src="js/validators.js" defer></script>
   <script src="js/password-toggle.js" defer></script>
